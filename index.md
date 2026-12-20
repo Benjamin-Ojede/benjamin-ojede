@@ -1,4 +1,4 @@
-<<meta name="google-site-verification" content="fLpYzdkD767DluXpUOMrGSLwDlzwNC5L3-lfe-c46wg" />
+<meta name="google-site-verification" content="fLpYzdkD767DluXpUOMrGSLwDlzwNC5L3-lfe-c46wg" />
 
 # Benjamin Modikayo Ojede
 **Powertrain Systems Engineer | Electric Mobility & DC Fast Charging Infrastructure Specialist**  
